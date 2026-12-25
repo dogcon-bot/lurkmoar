@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lurkmoar — Free Automotive Utility &amp; DIY Repair Hub</title>
+  <meta name="description" content="Free tire calculator, factory torque specs, OEM part numbers, and step-by-step DIY repair walkthroughs for 90s Nissan, Honda, Mazda, and Subaru enthusiast cars.">
+  <meta name="theme-color" content="#0c0e11">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://lurkmoar.com/">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to tools</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#home" data-nav="home">
+        <span class="brand-mark">LM</span>
+        <span>
+          <strong>Lurkmoar</strong>
+          <em>Free garage utility</em>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#tires" data-nav="tires">Tires</a>
+        <a href="#repairs" data-nav="repairs">Repairs</a>
+        <a href="#torque" data-nav="torque">Torque</a>
+        <a href="#parts" data-nav="parts">Parts</a>
+        <a href="#harbor" data-nav="harbor">Harbor</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="bread-strip" id="bread-strip" aria-label="Daily Bread">
+    <div class="wrap bread-row">
+      <div>
+        <p class="kicker">Daily Bread · 9 AM PT</p>
+        <p class="bread-title" id="bread-title">Loading today’s mix…</p>
+      </div>
+      <div class="bread-actions">
+        <a class="btn btn-small" id="bread-watch" href="https://www.youtube.com/@DJDogcon" target="_blank" rel="noopener noreferrer">Watch</a>
+        <a class="btn btn-small btn-ghost" href="https://www.youtube.com/@DJDogcon" target="_blank" rel="noopener noreferrer">Channel</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <section class="panel is-active" id="panel-home" data-panel="home">
+      <div class="wrap">
+        <p class="kicker">S13 · EG/EK/DC · NA/NB · GD WRX</p>
+        <h1>Shop numbers, tire math, and repair steps you can actually use.</h1>
+        <p class="lede">A free bench book for 90s imports. Compare wheel and tire packages, pull factory torque, copy OEM part numbers, and follow checkable DIY walkthroughs on your phone while the car is in the air.</p>
+        <div class="home-grid">
+          <a class="home-card" href="#tires">
+            <span class="kicker">01</span>
+            <h2>Tire &amp; wheel calculator</h2>
+            <p>Stock vs new diameter, revs/mile, speedometer error, poke, and inner clearance.</p>
+          </a>
+          <a class="home-card" href="#repairs">
+            <span class="kicker">02</span>
+            <h2>Repair walkthroughs</h2>
+            <p>Filter by chassis and system. Torque specs and part numbers sit on the step that needs them.</p>
+          </a>
+          <a class="home-card" href="#torque">
+            <span class="kicker">03</span>
+            <h2>Torque lookup</h2>
+            <p>Lugs, calipers, plugs, drain plugs, crank bolts — ft-lb and Nm, with tightening notes.</p>
+          </a>
+          <a class="home-card" href="#parts">
+            <span class="kicker">04</span>
+            <h2>Part catalog</h2>
+            <p>OEM and common aftermarket numbers for filters, plugs, belts, gaskets, and brakes.</p>
+          </a>
+        </div>
+        <aside class="note">
+          <strong>Confirm against your FSM.</strong> Specs here follow factory service manuals for the listed chassis. Year, ABS, engine code, and market can change a number. If a fastener holds the wheel, the crank, or the brakes, match the book for the car in front of you.
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-tires" data-panel="tires" hidden>
+      <div class="wrap">
+        <p class="kicker">Miata.net-style comparison</p>
+        <h1>Tire &amp; wheel size calculator</h1>
+        <p class="lede">Enter a metric size such as <code>205/55R16</code>. Optional wheel width and offset show poke and inner-clearance change in millimeters.</p>
+
+        <div class="preset-row" id="tire-presets" role="group" aria-label="Platform presets"></div>
+
+        <form class="calc-grid" id="tire-form" autocomplete="off">
+          <fieldset>
+            <legend>Stock</legend>
+            <label>Tire size <input id="stock-size" name="stock-size" value="205/55R16" spellcheck="false"></label>
+            <label>Wheel width (in) <input id="stock-width" name="stock-width" type="number" step="0.5" min="4" max="14" value="6.5"></label>
+            <label>Offset ET (mm) <input id="stock-offset" name="stock-offset" type="number" step="1" min="-50" max="80" value="45"></label>
+          </fieldset>
+          <fieldset>
+            <legend>New</legend>
+            <label>Tire size <input id="new-size" name="new-size" value="225/45R17" spellcheck="false"></label>
+            <label>Wheel width (in) <input id="new-width" name="new-width" type="number" step="0.5" min="4" max="14" value="7.5"></label>
+            <label>Offset ET (mm) <input id="new-offset" name="new-offset" type="number" step="1" min="-50" max="80" value="40"></label>
+          </fieldset>
+        </form>
+        <p class="form-error" id="tire-error" hidden></p>
+
+        <div class="diagram-wrap">
+          <svg id="tire-svg" viewBox="0 0 640 280" role="img" aria-label="Side-by-side tire diameter diagram"></svg>
+        </div>
+
+        <div class="warn" id="tire-warn" hidden></div>
+
+        <div class="table-scroll">
+          <table class="spec" id="tire-results">
+            <thead>
+              <tr><th>Measure</th><th>Stock</th><th>New</th><th>Delta</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <h2>Speedometer error</h2>
+        <p class="muted">If the new tire is taller, true road speed is higher than the gauge. A shorter tire reads high.</p>
+        <div class="table-scroll">
+          <table class="spec" id="speedo-table">
+            <thead>
+              <tr><th>Indicated</th><th>True speed</th><th>Error</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <h2>Wheel poke &amp; inner clearance</h2>
+        <div class="table-scroll">
+          <table class="spec" id="fitment-table">
+            <thead>
+              <tr><th>Measure</th><th>Change</th><th>Meaning</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-repairs" data-panel="repairs" hidden>
+      <div class="wrap">
+        <p class="kicker">Checkable garage walkthroughs</p>
+        <h1>Repair walkthroughs</h1>
+        <p class="lede">Filter by vehicle and system, or search a job. Step checks stay on this phone so you can put the screen down and pick the job back up.</p>
+        <div class="toolbar">
+          <label class="grow">Search <input id="repair-search" type="search" placeholder="timing belt, valve cover, bleed…"></label>
+          <label>Vehicle <select id="repair-vehicle"><option value="">All vehicles</option></select></label>
+          <label>System <select id="repair-system"><option value="">All systems</option></select></label>
+        </div>
+        <div id="repair-list" class="card-list"></div>
+        <article id="repair-detail" class="repair-detail" hidden></article>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-torque" data-panel="torque" hidden>
+      <div class="wrap">
+        <p class="kicker">Factory fasteners</p>
+        <h1>Torque specs lookup</h1>
+        <p class="lede">Search a fastener or filter by chassis. Values show ft-lb and Nm with dry, oiled, sequence, and threadlocker notes.</p>
+        <div class="toolbar">
+          <label class="grow">Search <input id="torque-search" type="search" placeholder="lug nut, spark plug, caliper…"></label>
+          <label>Vehicle <select id="torque-vehicle"><option value="">All vehicles</option></select></label>
+        </div>
+        <div class="table-scroll">
+          <table class="spec" id="torque-table">
+            <thead>
+              <tr>
+                <th>Vehicle</th>
+                <th>Fastener</th>
+                <th>ft-lb</th>
+                <th>Nm</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="muted" id="torque-count"></p>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-parts" data-panel="parts" hidden>
+      <div class="wrap">
+        <p class="kicker">OEM &amp; common aftermarket</p>
+        <h1>Part number catalog</h1>
+        <p class="lede">Search filters, plugs, gaskets, belts, pads, rotors, and fluids. Tap a number to copy it.</p>
+        <div class="toolbar">
+          <label class="grow">Search <input id="parts-search" type="search" placeholder="BKR5E-11, 14400-P28-004, oil filter…"></label>
+          <label>Vehicle <select id="parts-vehicle"><option value="">All vehicles</option></select></label>
+          <label>Type <select id="parts-type"><option value="">All types</option></select></label>
+        </div>
+        <div class="table-scroll">
+          <table class="spec" id="parts-table">
+            <thead>
+              <tr>
+                <th>Vehicle</th>
+                <th>Item</th>
+                <th>OEM</th>
+                <th>Aftermarket</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="muted" id="parts-count"></p>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-harbor" data-panel="harbor" hidden>
+      <div class="wrap">
+        <p class="kicker">Pacific Northwest · Grays Harbor</p>
+        <h1>Harbor notes &amp; Daily Bread</h1>
+        <p class="lede">Local car-culture notes, garage-season reminders, and the daily mix from Aberdeen.</p>
+        <div class="harbor-layout">
+          <article class="bread-card" id="harbor-bread"></article>
+          <div id="harbor-notes" class="card-list"></div>
+        </div>
+        <div class="link-row">
+          <a class="btn" href="https://djdogcon.com" target="_blank" rel="noopener noreferrer">djdogcon.com</a>
+          <a class="btn btn-ghost" href="https://dgsrecords.com" target="_blank" rel="noopener noreferrer">dgsrecords.com</a>
+          <a class="btn btn-ghost" href="https://dj-dogcon-shop.fourthwall.com/" target="_blank" rel="noopener noreferrer">Merch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Lurkmoar · lurkmoar.com · Free DIY utility for the home garage.</p>
+      <p class="footer-links">
+        <a href="https://www.youtube.com/@DJDogcon" target="_blank" rel="noopener noreferrer">Daily Bread</a>
+        <a href="https://djdogcon.com" target="_blank" rel="noopener noreferrer">DJ Dogcon</a>
+        <a href="https://dgsrecords.com" target="_blank" rel="noopener noreferrer">DGS Records</a>
+        <a href="https://dj-dogcon-shop.fourthwall.com/" target="_blank" rel="noopener noreferrer">Fourthwall merch</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" hidden>Copied</div>
+
+  <script src="assets/js/tires.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

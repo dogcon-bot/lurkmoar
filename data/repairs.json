@@ -1,0 +1,994 @@
+{
+  "updated": "2026-12-25",
+  "walkthroughs": [
+    {
+      "id": "s13-ka-valve-cover",
+      "title": "KA24DE valve cover gasket",
+      "vehicle": "S13/S14 240SX",
+      "chassis": "S13 / S14",
+      "engine": "KA24DE",
+      "system": "Engine",
+      "difficulty": "Easy",
+      "time": "1.5–2.5 hours",
+      "summary": "Stop oil weeping down the back of the KA. Replace the cover gasket and plug-well seals, then torque the cover in sequence.",
+      "tools": [
+        "10 mm socket",
+        "Ratchet and extensions",
+        "Gasket scraper",
+        "Brake cleaner",
+        "Torque wrench (in-lb or low ft-lb)",
+        "Shop rags"
+      ],
+      "safety": [
+        "Work on a cold engine.",
+        "Disconnect the negative battery cable if you will be around the starter or coils.",
+        "Keep oil off the exhaust; it smokes and stinks for a week."
+      ],
+      "parts": [
+        {
+          "name": "Valve cover gasket, S13 KA24DE",
+          "oem": "13270-53F01",
+          "aftermarket": "Fel-Pro VS50377R",
+          "notes": "S14 uses 13270-70F00"
+        },
+        {
+          "name": "Spark plug tube seals, S13",
+          "oem": "13271-53F00",
+          "aftermarket": "",
+          "notes": "Replace if wells are wet"
+        },
+        {
+          "name": "RTV / liquid gasket",
+          "oem": "",
+          "aftermarket": "Nissan ThreeBond or Permatex Ultra Grey",
+          "notes": "Half-moon corners only"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Remove the intake ducting and any covers that block the valve cover. Label vacuum lines if you have to move them."
+        },
+        {
+          "text": "Pull the spark plug wires by the boots, not the wires. Set them aside in firing-order order: 1-3-4-2."
+        },
+        {
+          "text": "Unbolt the valve cover. Loosen from the outside in so the cover does not warp. Lift the cover straight up; the plug-well seals may stick."
+        },
+        {
+          "text": "Scrape the old gasket off the cover and head. Do not gouge aluminum. Wipe both faces with brake cleaner until they are dry."
+        },
+        {
+          "text": "Press the new gasket into the cover groove. Seat the half-moon ends fully. Put a small dab of RTV where the FSM shows the cam-cap corners."
+        },
+        {
+          "text": "Set the cover on the head without sliding it. Start every bolt by hand."
+        },
+        {
+          "text": "Tighten the cover bolts in the numbered sequence on the cover, in two passes.",
+          "torque": "7–11 Nm (5.1–8.0 ft-lb). Do not crush the gasket."
+        },
+        {
+          "text": "Reinstall plug wires on the correct plugs. Start the engine and look for seepage after a heat cycle. Recheck bolt snugness only if the FSM allows a retorque."
+        }
+      ]
+    },
+    {
+      "id": "s13-front-brakes",
+      "title": "Front brake pads and rotors",
+      "vehicle": "S13/S14 240SX",
+      "chassis": "S13 / S14",
+      "engine": "KA24DE / SR20DET",
+      "system": "Brakes",
+      "difficulty": "Moderate",
+      "time": "2–3 hours",
+      "summary": "Replace front pads and rotors on the stock single-piston Nissan calipers. Measure the rotor and match ABS vs non-ABS hardware before you order parts.",
+      "tools": [
+        "Floor jack and stands",
+        "Lug wrench",
+        "14 mm and 17 mm sockets",
+        "C-clamp or pad spreader",
+        "Wire brush",
+        "Torque wrench",
+        "Brake cleaner",
+        "Bungee cord"
+      ],
+      "safety": [
+        "Support the car on stands. Never work under a car held only by a jack.",
+        "Do not breathe brake dust. Wipe with brake cleaner, not compressed air.",
+        "Keep grease off pad faces and rotors."
+      ],
+      "parts": [
+        {
+          "name": "Front pads, small CL22VB",
+          "oem": "41060-40F90",
+          "aftermarket": "Akebono ACT422",
+          "notes": "Non-ABS S13 / early S14"
+        },
+        {
+          "name": "Front rotor, 4-lug small",
+          "oem": "40206-40F02",
+          "aftermarket": "Centric 121.42057",
+          "notes": "Min thickness 18.0 mm on CL22VB"
+        },
+        {
+          "name": "Front pads, large CL25VA",
+          "oem": "41060-G8190",
+          "aftermarket": "Akebono ACT485",
+          "notes": "S13 ABS / late S14"
+        },
+        {
+          "name": "Brake fluid",
+          "oem": "",
+          "aftermarket": "DOT 3",
+          "notes": "Top off after compressing pistons"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Loosen lug nuts with the car on the ground. Jack the front, set stands, remove the wheels."
+        },
+        {
+          "text": "Remove the lower caliper pin bolt and swing the caliper up. Hang it from the spring with a bungee. Do not let it hang on the hose.",
+          "torque": "Pin bolts 22–31 Nm (16–23 ft-lb) on install"
+        },
+        {
+          "text": "Slide the old pads and shims out. Note which pad has the wear tab."
+        },
+        {
+          "text": "Remove the two torque-member bolts and lift the bracket off. Slide the rotor off the hub. If it is stuck, use the threaded holes with M8 bolts as pullers.",
+          "torque": "Torque-member bolts 72–97 Nm (53–72 ft-lb) on install"
+        },
+        {
+          "text": "Clean the hub face with a wire brush so the new rotor sits flat. A rusty hub is a common cause of pedal pulse."
+        },
+        {
+          "text": "Install the new rotor. Refit the bracket and torque the member bolts.",
+          "torque": "72–97 Nm (53–72 ft-lb)"
+        },
+        {
+          "text": "Compress the caliper piston with a C-clamp. Watch the master-cylinder reservoir and siphon fluid if it is near the top."
+        },
+        {
+          "text": "Install new pads and shims. Grease only the pad ears and abutment clips with brake grease."
+        },
+        {
+          "text": "Swing the caliper down, install the pin bolts, and torque.",
+          "torque": "22–31 Nm (16–23 ft-lb)"
+        },
+        {
+          "text": "Pump the pedal until it is firm before the car moves. Torque lug nuts in a star.",
+          "torque": "Lug nuts 98–118 Nm (72–87 ft-lb)"
+        },
+        {
+          "text": "Bed the pads with several moderate stops from 40 mph. Recheck fluid level and lug torque after the drive."
+        }
+      ]
+    },
+    {
+      "id": "s13-coilover-install",
+      "title": "Coilover installation and preload",
+      "vehicle": "S13/S14 240SX",
+      "chassis": "S13 / S14",
+      "engine": "KA24DE / SR20DET",
+      "system": "Suspension",
+      "difficulty": "Moderate",
+      "time": "3–5 hours",
+      "summary": "Swap stock struts for a matched coilover set. Set spring preload per the kit sheet, then torque the chassis bolts at ride height.",
+      "tools": [
+        "Floor jack and stands",
+        "Spring compressor if the kit ships unassembled",
+        "17 mm and 19 mm sockets",
+        "Torque wrench",
+        "Penetrating oil",
+        "Jack under the knuckle"
+      ],
+      "safety": [
+        "A compressed spring stores enough energy to break bones. Use a proper compressor and keep your face out of the line of the spring.",
+        "Support the knuckle so the brake hose and ABS wire are not stretched.",
+        "Get an alignment after ride-height changes."
+      ],
+      "parts": [
+        {
+          "name": "Coilover kit, S13/S14",
+          "oem": "",
+          "aftermarket": "Tein Flex / BC Racing BR / Stance",
+          "notes": "Match true rear vs divorced rear if you still have stock rear layout"
+        },
+        {
+          "name": "Front strut top-hat nuts",
+          "oem": "",
+          "aftermarket": "",
+          "notes": "Reuse only if threads are clean"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Measure current ride height at all four corners and photograph the stock setup. Loosen lug nuts, jack the car, and set stands."
+        },
+        {
+          "text": "Remove the wheel. Unbolt the brake hose bracket and ABS wire from the strut so they hang free."
+        },
+        {
+          "text": "Support the knuckle with a jack. Remove the two lower strut through-bolts and the three top-hat nuts in the engine bay or trunk.",
+          "torque": "Top-hat nuts typically 16–21 Nm (12–15 ft-lb); confirm kit and FSM"
+        },
+        {
+          "text": "Drop the strut out. If the kit is not assembled, compress the spring, swap the hat, and set preload exactly as the kit sheet says. Most street kits want little or no extra preload beyond seating the spring."
+        },
+        {
+          "text": "Install the new coilover. Start the top nuts and lower bolts by hand."
+        },
+        {
+          "text": "Torque the lower through-bolts with the suspension loaded at ride height, not hanging.",
+          "torque": "Typical S13/S14 lower bolts 108–127 Nm (80–94 ft-lb); confirm year"
+        },
+        {
+          "text": "Torque the top-hat nuts. Reattach the hose and ABS clips.",
+          "torque": "16–21 Nm (12–15 ft-lb)"
+        },
+        {
+          "text": "Set ride height with the lower locking collars. Keep left and right within a few millimeters. Tighten the locking collars."
+        },
+        {
+          "text": "Torque lug nuts, settle the car, and remeasure. Align the car before driving hard.",
+          "torque": "Lug nuts 98–118 Nm (72–87 ft-lb)"
+        }
+      ]
+    },
+    {
+      "id": "s13-plugs-timing",
+      "title": "Spark plugs and ignition timing check",
+      "vehicle": "S13/S14 240SX",
+      "chassis": "S13 / S14",
+      "engine": "KA24DE",
+      "system": "Engine",
+      "difficulty": "Easy",
+      "time": "1–1.5 hours",
+      "summary": "Replace KA24DE plugs, inspect wires, and check base timing at idle with a timing light. S14 idle timing is 20° ± 2° BTDC with the timing connector handled per the FSM.",
+      "tools": [
+        "5/8 in spark plug socket",
+        "Torque wrench",
+        "Feeler or gap gauge",
+        "Timing light",
+        "Jumper for the timing check connector if required",
+        "Dielectric grease"
+      ],
+      "safety": [
+        "Stay clear of the belts and fan when the engine is running.",
+        "Do not pull plug wires by the cable."
+      ],
+      "parts": [
+        {
+          "name": "KA24DE plugs, S13 standard",
+          "oem": "22401-53J06",
+          "aftermarket": "NGK BKR5E-11",
+          "notes": "Gap 1.0–1.1 mm"
+        },
+        {
+          "name": "KA24DE plugs, S14",
+          "oem": "22401-53J07",
+          "aftermarket": "NGK PFR5G-11",
+          "notes": "Confirm year on the under-hood label"
+        },
+        {
+          "name": "Plug wire set",
+          "oem": "",
+          "aftermarket": "NGK or OEM Nissan",
+          "notes": "Replace if resistance is over 30 kΩ"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Let the engine cool. Blow debris out of the plug wells so nothing falls into the cylinder."
+        },
+        {
+          "text": "Remove one plug at a time. Compare the old plug to a heat-range chart: tan is healthy, wet black is oil or fuel, chalk white is lean or hot."
+        },
+        {
+          "text": "Gap the new plugs to 1.0–1.1 mm (0.039–0.043 in). Do not gap platinum plugs aggressively; confirm the gap and replace if it is wrong."
+        },
+        {
+          "text": "Thread each plug by hand, then torque.",
+          "torque": "20–29 Nm (14–22 ft-lb), dry threads"
+        },
+        {
+          "text": "Dab dielectric grease inside each boot and push until it clicks. Route wires in the factory clips. Firing order is 1-3-4-2."
+        },
+        {
+          "text": "Warm the engine to operating temperature. Connect a timing light to cylinder 1. Idle should be about 700 ± 50 rpm in Neutral."
+        },
+        {
+          "text": "Read timing at the crank pulley marks. On a 1996 KA24DE the FSM lists 20° ± 2° BTDC at idle. Follow the FSM for the timing-check connector on your year; do not guess with a jumper."
+        },
+        {
+          "text": "If timing is out and the distributor or CAS is adjustable on your year, loosen, rotate a hair, and recheck. If it is not adjustable, look for a stretched chain, jumped CAS, or a vacuum leak instead of forcing a number."
+        }
+      ]
+    },
+    {
+      "id": "s13-diff-trans-fluid",
+      "title": "Differential and transmission fluid service",
+      "vehicle": "S13/S14 240SX",
+      "chassis": "S13 / S14",
+      "engine": "KA24DE / SR20DET",
+      "system": "Drivetrain",
+      "difficulty": "Easy",
+      "time": "1–1.5 hours",
+      "summary": "Drain and refill the manual gearbox and R200 differential. Crack the fill plug first so you are never stuck with an empty case and a seized fill plug.",
+      "tools": [
+        "Floor jack and stands",
+        "Ratchet with hex or square-drive plug tool",
+        "Drain pan",
+        "Fluid pump",
+        "Torque wrench",
+        "Gloves"
+      ],
+      "safety": [
+        "Gear oil is slick. Clean spills before you stand up.",
+        "Hot fluid burns. Drive just long enough to warm it, then let it sit a few minutes."
+      ],
+      "parts": [
+        {
+          "name": "Manual transmission fluid",
+          "oem": "",
+          "aftermarket": "GL-4 75W-90 or Nissan MTF",
+          "notes": "Do not put GL-5 in the gearbox if the FSM calls GL-4"
+        },
+        {
+          "name": "Differential gear oil",
+          "oem": "",
+          "aftermarket": "GL-5 80W-90",
+          "notes": "R200, fill to the hole"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Park level, jack the car, and set four stands so the car sits level. You cannot read a fill level on a tilted chassis."
+        },
+        {
+          "text": "On the transmission, loosen the fill plug first, then the drain plug. Drain fully.",
+          "torque": "Drain and fill 25–34 Nm (18–25 ft-lb)"
+        },
+        {
+          "text": "Clean the drain plug, refit it, and torque. Pump fresh fluid into the fill hole until it weeps back out.",
+          "torque": "25–34 Nm (18–25 ft-lb)"
+        },
+        {
+          "text": "Refit the fill plug and torque. Wipe the case so a later leak is obvious."
+        },
+        {
+          "text": "On the differential, crack the fill plug first, then the drain. Catch the oil. A glittery film on the magnet is normal wear; chunks are not.",
+          "torque": "Diff drain and fill 39–59 Nm (29–43 ft-lb)"
+        },
+        {
+          "text": "Refit the drain plug, fill until fluid weeps from the fill hole, then torque the fill plug.",
+          "torque": "39–59 Nm (29–43 ft-lb)"
+        },
+        {
+          "text": "Drive a short loop, park level, and check for weeps. Recheck torque if a plug was seeping."
+        }
+      ]
+    },
+    {
+      "id": "honda-timing-belt",
+      "title": "Timing belt and water pump",
+      "vehicle": "Civic / Integra",
+      "chassis": "EG / EK / DC",
+      "engine": "D-series / B-series",
+      "system": "Engine",
+      "difficulty": "Hard",
+      "time": "5–8 hours",
+      "summary": "Interference engines. Replace the belt, tensioner, and water pump together. Set TDC, keep the cams from jumping, and torque the crank bolt to the engine-specific spec.",
+      "tools": [
+        "Floor jack and stands",
+        "Crank pulley holder or strap wrench",
+        "19 mm crank socket",
+        "10, 12, 14 mm sockets",
+        "Torque wrench",
+        "Drain pan",
+        "Paint pen"
+      ],
+      "safety": [
+        "These engines are interference. A jumped belt can bend valves.",
+        "Support the engine when the passenger-side mount comes off.",
+        "Keep coolant off the belt and tensioner."
+      ],
+      "parts": [
+        {
+          "name": "D16 timing belt",
+          "oem": "14400-P28-004",
+          "aftermarket": "Gates T224",
+          "notes": "90k miles or 6–7 years"
+        },
+        {
+          "name": "D-series water pump, EG",
+          "oem": "19200-P08-004",
+          "aftermarket": "Aisin",
+          "notes": "EK often 19200-P2A-A01"
+        },
+        {
+          "name": "B-series timing belt",
+          "oem": "14400-P72-014",
+          "aftermarket": "Gates",
+          "notes": "Confirm B18 vs B16"
+        },
+        {
+          "name": "B-series water pump",
+          "oem": "19200-P72-013",
+          "aftermarket": "Aisin WPH-801",
+          "notes": ""
+        }
+      ],
+      "steps": [
+        {
+          "text": "Disconnect the battery. Drain the coolant. Remove the passenger wheel and splash shield. Support the engine and remove the side mount if the FSM for your chassis requires it."
+        },
+        {
+          "text": "Remove accessory belts, valve cover if needed for marks, and the timing covers.",
+          "torque": "Cover bolts 10 Nm (7 ft-lb / 84 in-lb)"
+        },
+        {
+          "text": "Turn the crank to TDC compression on cylinder 1. Line up the crank mark, cam mark, and the pointer. Mark the old belt direction if you plan to inspect it."
+        },
+        {
+          "text": "Hold the crank and remove the pulley bolt. EG D-series is a high torque bolt; EK D-series is torque-to-yield.",
+          "torque": "EG D-series 181 Nm (134 ft-lb). EK D-series 19 Nm (14 ft-lb) + 90°. B-series 176 Nm (130 ft-lb)."
+        },
+        {
+          "text": "Loosen the tensioner, slip the old belt off, and inspect the teeth on the crank and cam gears."
+        },
+        {
+          "text": "Remove the water pump and clean the block face. Install the new pump with a new gasket or O-ring.",
+          "torque": "Pump bolts 12 Nm (9 ft-lb / 108 in-lb); EK D-series large bolt 44 Nm (33 ft-lb)"
+        },
+        {
+          "text": "Install the new tensioner and belt. Keep the marks aligned. Tension the belt per the FSM: typically loosen the tensioner, rotate the crank, then lock the tensioner.",
+          "torque": "D-series tensioner 44 Nm (33 ft-lb). B-series 54 Nm (40 ft-lb). Cam pulley D/B18B 37 Nm (27 ft-lb); B16A2 56 Nm (41 ft-lb)."
+        },
+        {
+          "text": "Rotate the engine by hand two full turns and confirm every mark still lines up at TDC. If a mark is off, stop and reset. Do not start the engine."
+        },
+        {
+          "text": "Reinstall covers, pulley, belts, and coolant. Bleed the cooling system. Start, watch for leaks, and confirm the temperature gauge."
+        }
+      ]
+    },
+    {
+      "id": "honda-valve-lash",
+      "title": "Valve lash adjustment",
+      "vehicle": "Civic / Integra",
+      "chassis": "EG / EK / DC",
+      "engine": "D-series / B-series",
+      "system": "Engine",
+      "difficulty": "Moderate",
+      "time": "1.5–2.5 hours",
+      "summary": "Set cold valve clearance on a Honda rocker engine. Use the FSM lash for your engine code; D-series and B-series numbers are not the same.",
+      "tools": [
+        "Valve cover 10 mm",
+        "Flat screwdriver",
+        "Feeler gauges",
+        "Jam-nut wrench (10 mm or 12 mm)",
+        "Torque wrench",
+        "New valve cover gasket if the old one is hard"
+      ],
+      "safety": [
+        "Adjust valves on a cold engine, below about 100°F.",
+        "Keep feeler gauges clean so you do not read oil film as clearance."
+      ],
+      "parts": [
+        {
+          "name": "Valve cover gasket, D-series",
+          "oem": "12341-P2A-000",
+          "aftermarket": "Fel-Pro VS50606R",
+          "notes": "Replace if cracked"
+        },
+        {
+          "name": "Spark plug tube seals",
+          "oem": "",
+          "aftermarket": "",
+          "notes": "Replace if oil is in the wells"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Let the engine cool overnight if you can. Remove the intake tube and valve cover. Note the spark-plug tube seals."
+        },
+        {
+          "text": "Turn the crank to TDC compression on cylinder 1. The valves on cylinder 1 should both have clearance. This is the first adjustment stop."
+        },
+        {
+          "text": "Measure intake and exhaust lash with a feeler gauge. D16 intake is 0.18–0.22 mm (0.007–0.009 in) and exhaust 0.23–0.27 mm (0.009–0.011 in). B18C intake is 0.15–0.19 mm and exhaust 0.17–0.21 mm. B18B is tighter: intake 0.08–0.12 mm, exhaust 0.16–0.20 mm."
+        },
+        {
+          "text": "To adjust, loosen the lock nut, turn the screw until the gauge has a light drag, hold the screw, and tighten the lock nut.",
+          "torque": "D16Z6/D16Y8 lock nuts 19 Nm (168 in-lb). D16Y7 18 Nm (156 in-lb). B18C 20 Nm (14 ft-lb). B18B 24 Nm (18 ft-lb)."
+        },
+        {
+          "text": "Recheck the gap after locking. The nut often pulls the screw a hair."
+        },
+        {
+          "text": "Rotate the crank to the next cylinder in the firing order 1-3-4-2 and repeat until every valve is set."
+        },
+        {
+          "text": "Install the cover gasket and torque the cap nuts.",
+          "torque": "Valve cover nuts about 10 Nm (7–8 ft-lb / 86 in-lb)"
+        },
+        {
+          "text": "Start the engine. A light tick that fades as oil reaches the head is common. A loud tick that stays means a lash is still loose."
+        }
+      ]
+    },
+    {
+      "id": "honda-brakes-bleed",
+      "title": "Brake pads, rotors, and bleed",
+      "vehicle": "Civic / Integra",
+      "chassis": "EG / EK / DC",
+      "engine": "D-series / B-series",
+      "system": "Brakes",
+      "difficulty": "Moderate",
+      "time": "2.5–4 hours",
+      "summary": "Front pad and rotor service on EG/EK/DC, then a four-corner bleed. Honda bleed order is right-rear, left-front, left-rear, right-front.",
+      "tools": [
+        "Jack and stands",
+        "12 mm and 17 mm sockets",
+        "C-clamp",
+        "Clear hose and bottle",
+        "Torque wrench",
+        "DOT 3 fluid",
+        "Wire brush"
+      ],
+      "safety": [
+        "Stand the car. Chock the rear wheels.",
+        "Brake fluid eats paint. Wipe drips immediately.",
+        "Never let the master cylinder run dry during a bleed."
+      ],
+      "parts": [
+        {
+          "name": "Civic front pads",
+          "oem": "45022-S04-000",
+          "aftermarket": "Akebono ACT465",
+          "notes": "Confirm rotor diameter"
+        },
+        {
+          "name": "Integra front pads",
+          "oem": "45022-ST7-000",
+          "aftermarket": "Hawk HP Plus",
+          "notes": "GS-R vs LS differ"
+        },
+        {
+          "name": "Brake fluid",
+          "oem": "",
+          "aftermarket": "DOT 3",
+          "notes": "Bleed screw 78 in-lb"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Loosen lugs, jack, stand, and remove the front wheels."
+        },
+        {
+          "text": "Remove the two caliper pin bolts and lift the caliper off. Hang it from the strut.",
+          "torque": "Front pin bolts 27–33 Nm (20–24 ft-lb) depending on ABS"
+        },
+        {
+          "text": "Remove pads and shims. Unbolt the caliper bracket if you are replacing rotors.",
+          "torque": "Front bracket 108 Nm (80 ft-lb)"
+        },
+        {
+          "text": "Clean the hub, install the new rotor, and torque the bracket.",
+          "torque": "80 ft-lb (108 Nm)"
+        },
+        {
+          "text": "Compress the piston. Honda pistons push straight in; they do not wind in like some rear calipers."
+        },
+        {
+          "text": "Install pads, refit the caliper, and torque the pin bolts.",
+          "torque": "20–24 ft-lb"
+        },
+        {
+          "text": "Bleed in Honda order: RR, LF, LR, RF. Have a helper pump and hold the pedal, open the bleeder, close it, then release. Or use a one-person vacuum bleeder.",
+          "torque": "Bleeder 9 Nm (78 in-lb)"
+        },
+        {
+          "text": "Pump the pedal firm, torque lugs, and bed the pads.",
+          "torque": "Lug nuts 108 Nm (80 ft-lb)"
+        }
+      ]
+    },
+    {
+      "id": "honda-clutch-slave",
+      "title": "Clutch slave cylinder and bleed",
+      "vehicle": "Civic / Integra",
+      "chassis": "EG / EK / DC",
+      "engine": "D-series / B-series",
+      "system": "Drivetrain",
+      "difficulty": "Moderate",
+      "time": "1.5–2.5 hours",
+      "summary": "Replace a leaking slave, then bleed the clutch hydraulic circuit until the pedal is firm and the gears engage cleanly.",
+      "tools": [
+        "12 mm socket",
+        "Flare wrench",
+        "Catch bottle",
+        "Clear hose",
+        "DOT 3 fluid",
+        "Jack and stands if the slave is hard to reach"
+      ],
+      "safety": [
+        "Clutch fluid is brake fluid. It ruins paint.",
+        "Do not let the reservoir run dry."
+      ],
+      "parts": [
+        {
+          "name": "Clutch slave cylinder, Civic",
+          "oem": "46930-SR3-013",
+          "aftermarket": "Exedy / Nabtesco",
+          "notes": "Confirm EG vs EK vs Integra"
+        },
+        {
+          "name": "Clutch fluid",
+          "oem": "",
+          "aftermarket": "DOT 3",
+          "notes": "Same reservoir family as the brake fluid on these cars"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Find the slave on the transmission bellhousing. Clean the area so dirt does not enter the line."
+        },
+        {
+          "text": "Place a catch bottle under the slave. Loosen the hard line with a flare wrench, then unbolt the slave.",
+          "torque": "Slave bolts 22 Nm (16 ft-lb) on install"
+        },
+        {
+          "text": "Compare the old and new slave. Bench-bleed the new unit if the maker instructs it: fill, stroke the piston, and keep the port up."
+        },
+        {
+          "text": "Bolt the new slave on, reconnect the line, and snug the fitting. Do not twist the hard line."
+        },
+        {
+          "text": "Fill the clutch reservoir. Bleed at the slave bleeder: open, press the clutch, close, release. Repeat until the fluid is clear and the pedal is firm.",
+          "torque": "Bleeder snug, about 8–9 Nm; do not snap it"
+        },
+        {
+          "text": "Check for leaks with the pedal held down. Road-test for clean shifts. If the pedal still sinks, the master cylinder may be bypassing internally."
+        }
+      ]
+    },
+    {
+      "id": "miata-timing-seals",
+      "title": "Timing belt and front seals",
+      "vehicle": "Miata NA/NB",
+      "chassis": "NA / NB",
+      "engine": "BP 1.8",
+      "system": "Engine",
+      "difficulty": "Hard",
+      "time": "5–7 hours",
+      "summary": "Replace the BP timing belt, tensioner, idler, water pump, and front crank and cam seals. The Miata is an interference engine.",
+      "tools": [
+        "Jack and stands",
+        "Crank holding tool",
+        "21 mm crank socket",
+        "10, 12, 14 mm sockets",
+        "Seal puller",
+        "Torque wrench",
+        "Drain pan"
+      ],
+      "safety": [
+        "Interference engine. Marks must line up before the first start.",
+        "The crank bolt is tight. Use a holder, not a screwdriver in the flywheel, unless the FSM method is followed."
+      ],
+      "parts": [
+        {
+          "name": "Timing belt, 1.8",
+          "oem": "B6S7-12-205C",
+          "aftermarket": "Gates TCK205",
+          "notes": "Also sold as B660-12-205"
+        },
+        {
+          "name": "Water pump",
+          "oem": "B6BF-15-010F",
+          "aftermarket": "Aisin",
+          "notes": "Gasket B6BF-15-116"
+        },
+        {
+          "name": "Front crank seal",
+          "oem": "BP05-11-312",
+          "aftermarket": "National",
+          "notes": ""
+        },
+        {
+          "name": "Cam seals",
+          "oem": "BP05-10-602",
+          "aftermarket": "",
+          "notes": "Intake and exhaust"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Disconnect the battery. Drain coolant. Remove the accessory belts, passenger splash shield, and crank pulley.",
+          "torque": "Four pulley-to-boss bolts 12–18 Nm (9–13 ft-lb)"
+        },
+        {
+          "text": "Remove the timing covers.",
+          "torque": "Cover bolts 8–11 Nm (71–97 in-lb)"
+        },
+        {
+          "text": "Set TDC. Align the crank sprocket mark and both cam marks with the pointers. Hold the crank and remove the boss bolt.",
+          "torque": "Late 1991-on boss bolt 157–167 Nm (116–123 ft-lb) with blue threadlocker. 1990–early 1991 short-nose is 108–118 Nm (80–87 ft-lb)."
+        },
+        {
+          "text": "Release the tensioner, remove the belt, tensioner, and idler. Pull the cam and crank seals without scoring the shafts."
+        },
+        {
+          "text": "Install new seals with the lips lubricated. Drive them square."
+        },
+        {
+          "text": "Replace the water pump.",
+          "torque": "Pump bolts 19–25 Nm (14–18 ft-lb)"
+        },
+        {
+          "text": "Install the new idler, tensioner, and belt. Tension per the FSM, then torque the tensioner and idler.",
+          "torque": "Tensioner and idler 38–51 Nm (28–38 ft-lb). Cam sprocket 49–61 Nm (36–45 ft-lb)."
+        },
+        {
+          "text": "Turn the engine two revolutions by hand and recheck every mark. Reassemble, refill coolant, bleed, and watch for leaks."
+        }
+      ]
+    },
+    {
+      "id": "miata-shifter-turret",
+      "title": "Shifter turret rebuild",
+      "vehicle": "Miata NA/NB",
+      "chassis": "NA / NB",
+      "engine": "BP 1.8",
+      "system": "Drivetrain",
+      "difficulty": "Moderate",
+      "time": "2–3 hours",
+      "summary": "Cure a floppy, notchy shifter with new turret bushings, seats, and spring. Work on a cool transmission so the plastic seats do not fight you.",
+      "tools": [
+        "Phillips and flat screwdrivers",
+        "10 mm socket",
+        "Pick",
+        "Needle-nose pliers",
+        "Grease rated for shifter bushings",
+        "Trim tools"
+      ],
+      "safety": [
+        "The console clips break if you pry cold plastic in a hurry. Warm the cabin if the car sat outside.",
+        "Do not drop the spring cap; the spring is under load."
+      ],
+      "parts": [
+        {
+          "name": "Shifter rebuild kit",
+          "oem": "",
+          "aftermarket": "Mazda / Flyin' Miata turret kit",
+          "notes": "Bushings, seats, spring, boot"
+        },
+        {
+          "name": "Shift knob",
+          "oem": "",
+          "aftermarket": "",
+          "notes": "Optional, if the old knob is worn"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Unscrew the shift knob. Pull the inner boot. Remove the console screws and lift the console enough to reach the turret."
+        },
+        {
+          "text": "Remove the outer rubber boot and the three 10 mm bolts that hold the turret cap. Lift the cap slowly; the spring and upper seat come with it.",
+          "torque": "Turret bolts: snug only, about 8–11 Nm. The threads are in soft alloy."
+        },
+        {
+          "text": "Lift the shifter out. Photograph the order of seats, bushings, and washers before anything rolls under the seat."
+        },
+        {
+          "text": "Clean the turret bore. Press in the new lower bushing and seat. Grease lightly with the grease supplied in the kit."
+        },
+        {
+          "text": "Install the shifter, upper seat, spring, and cap. Start all three bolts by hand so you do not cross-thread the housing."
+        },
+        {
+          "text": "Torque the cap bolts gently and evenly.",
+          "torque": "About 8–11 Nm (71–97 in-lb). Stop if the alloy starts to yield."
+        },
+        {
+          "text": "Refit boots, console, and knob. Cycle every gear with the engine off, then on a road test. A little grease quiets a new kit; too much makes it feel vague."
+        }
+      ]
+    },
+    {
+      "id": "miata-brakes",
+      "title": "Brake pad and rotor service",
+      "vehicle": "Miata NA/NB",
+      "chassis": "NA / NB",
+      "engine": "BP 1.8",
+      "system": "Brakes",
+      "difficulty": "Easy",
+      "time": "2–3 hours",
+      "summary": "Front pad and rotor replacement on NA/NB. The Miata is light; warped rotors usually come from a rusty hub or a dragging caliper, not from one mountain road.",
+      "tools": [
+        "Jack and stands",
+        "12 mm and 14 mm sockets",
+        "C-clamp",
+        "Wire brush",
+        "Torque wrench",
+        "Brake cleaner"
+      ],
+      "safety": [
+        "Stand the car. The Miata jack points are easy to miss; use the factory rails.",
+        "Do not hang the caliper on the hose."
+      ],
+      "parts": [
+        {
+          "name": "Front pads",
+          "oem": "NAY1-33-28Z",
+          "aftermarket": "Hawk HPS",
+          "notes": "Later cars NAZ0-33-28Z-9F"
+        },
+        {
+          "name": "Front rotor, 94-97",
+          "oem": "NA75-33-25X",
+          "aftermarket": "Centric",
+          "notes": "Confirm year"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Loosen lugs, jack at the factory point, stand, and remove the wheels."
+        },
+        {
+          "text": "Remove the caliper slide bolts and lift the caliper off the bracket.",
+          "torque": "Slide bolts about 22–29 Nm (16–22 ft-lb)"
+        },
+        {
+          "text": "Remove pads. If the rotors are due, unbolt the bracket and slide the rotor off.",
+          "torque": "Bracket bolts 49–69 Nm (36–51 ft-lb)"
+        },
+        {
+          "text": "Clean the hub face. Install the new rotor and bracket.",
+          "torque": "36–51 ft-lb"
+        },
+        {
+          "text": "Compress the piston, grease the pad ears, and install pads and shims."
+        },
+        {
+          "text": "Refit the caliper and torque the slide bolts. Pump the pedal firm.",
+          "torque": "16–22 ft-lb"
+        },
+        {
+          "text": "Torque lugs and bed the pads with progressive stops.",
+          "torque": "Lug nuts 88–118 Nm (65–87 ft-lb)"
+        }
+      ]
+    },
+    {
+      "id": "wrx-plugs-coils",
+      "title": "Spark plugs and coil packs",
+      "vehicle": "Impreza WRX EJ205",
+      "chassis": "GD",
+      "engine": "EJ205",
+      "system": "Engine",
+      "difficulty": "Moderate",
+      "time": "1.5–2.5 hours",
+      "summary": "EJ205 plugs sit under individual coils. The left bank needs the battery and washer tank moved. Torque plugs dry; oil on the threads changes the clamp load.",
+      "tools": [
+        "10 mm and 12 mm sockets",
+        "5/8 spark plug socket with extension",
+        "Torque wrench",
+        "Dielectric grease",
+        "Battery terminal wrench"
+      ],
+      "safety": [
+        "Disconnect the battery before unplugging coils.",
+        "Work on a cold engine so you do not strip aluminum plug threads."
+      ],
+      "parts": [
+        {
+          "name": "Spark plugs",
+          "oem": "22401AA530",
+          "aftermarket": "NGK PFR6G",
+          "notes": "FSM gap 0.7–0.8 mm. Later supersession 22401AA531"
+        },
+        {
+          "name": "Coil / ignitor",
+          "oem": "FK0140",
+          "aftermarket": "Diamond FK0140",
+          "notes": "Replace if the boot is cracked or oil-soaked"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Disconnect the negative battery terminal. On the left bank, remove the battery, tray, and washer tank so you can reach the rear coil."
+        },
+        {
+          "text": "Unplug one coil, remove its bolt, and pull the coil straight up.",
+          "torque": "Coil bolt 16 Nm (12 ft-lb) on install"
+        },
+        {
+          "text": "Blow out the plug well. Remove the plug with a 5/8 socket and extension."
+        },
+        {
+          "text": "Check the new plug gap at 0.7–0.8 mm. Thread it by hand. Torque dry plugs to spec. If the maker pre-lubed the threads, reduce torque by about one-third.",
+          "torque": "21 Nm (15.5 ft-lb) dry"
+        },
+        {
+          "text": "Dab dielectric grease in the coil boot, seat the coil, and torque the bolt.",
+          "torque": "16 Nm (12 ft-lb)"
+        },
+        {
+          "text": "Repeat for all four cylinders. Reinstall the washer tank, battery, and airbox. Start the engine and confirm a smooth idle with no misfire."
+        }
+      ]
+    },
+    {
+      "id": "wrx-brakes",
+      "title": "Brake pad and rotor service",
+      "vehicle": "Impreza WRX EJ205",
+      "chassis": "GD",
+      "engine": "EJ205",
+      "system": "Brakes",
+      "difficulty": "Moderate",
+      "time": "2.5–3.5 hours",
+      "summary": "Front pad service on the GD WRX two-piston calipers, with rotor replacement if the discs are under spec or pulsing. Torque the support and caliper body separately.",
+      "tools": [
+        "Jack and stands",
+        "14 mm and 17 mm sockets",
+        "Pad spreader",
+        "Torque wrench",
+        "Brake cleaner",
+        "Molykote or Subaru pad grease"
+      ],
+      "safety": [
+        "Stand the car. WRX front brakes are heavier than a Miata; support the caliper.",
+        "Replace pads in axle pairs."
+      ],
+      "parts": [
+        {
+          "name": "Front pads",
+          "oem": "26296FE040",
+          "aftermarket": "Hawk HPS",
+          "notes": "Later supersession 26296FE100"
+        },
+        {
+          "name": "Pad grease",
+          "oem": "26298AC000",
+          "aftermarket": "Molykote AS-880N",
+          "notes": "Clip contact only"
+        }
+      ],
+      "steps": [
+        {
+          "text": "Loosen lugs, jack, stand, and remove the front wheels."
+        },
+        {
+          "text": "Remove the caliper body bolts and lift the caliper off the support. Hang it from the strut.",
+          "torque": "Caliper body bolts 37 Nm (27.5 ft-lb) on turbo WRX"
+        },
+        {
+          "text": "Remove pads and clips. If rotors are due, unbolt the support from the knuckle and slide the rotor off.",
+          "torque": "Support to housing 80 Nm (59 ft-lb)"
+        },
+        {
+          "text": "Clean the hub, install the rotor, and torque the support.",
+          "torque": "80 Nm (59 ft-lb)"
+        },
+        {
+          "text": "Install new clips. Put a thin coat of Molykote on the pad-to-clip faces only. Fit the pads."
+        },
+        {
+          "text": "Compress the pistons evenly. Refit the caliper body and torque the bolts.",
+          "torque": "37 Nm (27.5 ft-lb)"
+        },
+        {
+          "text": "If you opened a hose, use new crush washers and bleed.",
+          "torque": "Union bolt 18 Nm (13 ft-lb)"
+        },
+        {
+          "text": "Pump the pedal firm, torque lugs in a star, and bed the pads.",
+          "torque": "Lug nuts 90 Nm (66 ft-lb)"
+        }
+      ]
+    }
+  ]
+}

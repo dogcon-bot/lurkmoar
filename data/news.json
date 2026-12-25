@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-25",
+  "daily_bread": {
+    "title": "The Daily Breads · Bread 478 · 12/25",
+    "video_id": "zYCe5Mra8P0",
+    "url": "https://www.youtube.com/watch?v=zYCe5Mra8P0",
+    "channel": "https://www.youtube.com/@DJDogcon",
+    "airs": "9 AM PT daily",
+    "blurb": "Daily Bread is DJ Dogcon’s morning mix from Aberdeen. New episode every day at 9 AM PT on YouTube."
+  },
+  "items": [
+    {
+      "date": "2026-12-25",
+      "tag": "Garage",
+      "title": "Cold-start week on the Harbor",
+      "body": "Grays Harbor mornings are sitting near freezing. Check tire pressure before the first wet highway run, top off washer fluid rated for ice, and look under the car for a fresh oil or coolant drip after the overnight sit. A 90s import that lived through a wet fall will tell on itself once the metal is cold."
+    },
+    {
+      "date": "2026-12-25",
+      "tag": "Safety",
+      "title": "Jack stands, not the floor jack",
+      "body": "Holiday wrenching still needs stands under the pinch welds or factory points. Chock the wheels that stay on the ground. If a walkthrough says the car is in the air, finish that step before you crawl under it."
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "Local",
+      "title": "Harbor car clubs kept the lots busy this year",
+      "body": "Midnight Cruizers filled Five Star Chevrolet in Aberdeen in August. Pushrods of Hoquiam ran Hot Rods in Hoquiam and later Wheels and Waves at Shoalwater. Red, White and Boom put a downtown Aberdeen cruise on Broadway on the Fourth. Winter is shop season; the lots come back when the rain eases."
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "Maintenance",
+      "title": "Brake fluid hates a wet winter",
+      "body": "DOT 3 and DOT 4 pull moisture from the air. If the pedal feels long after a pad slap, bleed from the farthest corner and keep the reservoir from running dry. Fresh fluid is cheap insurance on Highway 12 and the coast roads."
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "Music",
+      "title": "DGS Records from Grays Harbor",
+      "body": "DJ Dogcon records on DGS Records out of Aberdeen. The Harbor single, Legal Dope, and the rest of the 2026 catalog live at dgsrecords.com. Merch is on the Fourthwall shop linked in the footer."
+    }
+  ],
+  "links": [
+    { "label": "DJ Dogcon", "url": "https://djdogcon.com" },
+    { "label": "DGS Records", "url": "https://dgsrecords.com" },
+    { "label": "Daily Bread", "url": "https://www.youtube.com/@DJDogcon" },
+    { "label": "Fourthwall merch", "url": "https://dj-dogcon-shop.fourthwall.com/" }
+  ]
+}
